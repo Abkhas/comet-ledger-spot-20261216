@@ -1,5 +1,6 @@
 // Slip kind 7 of 72 (Stars): Orchard Star.
 // The true chart reads "five points"; the Eclipse Clerk's copy reads "seven points".
+// Orchard Star gains points: the copy is busier than the true chart.
 export default {
   id: 6,
   name: "Orchard Star",

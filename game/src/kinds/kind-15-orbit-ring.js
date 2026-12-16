@@ -1,5 +1,6 @@
 // Slip kind 16 of 72 (Rings): Orbit Ring.
 // The true chart reads "ring tilted up"; the Eclipse Clerk's copy reads "ring tilted down".
+// Orbit Ring flips its tilt: up in the ledger, down in the copy.
 export default {
   id: 15,
   name: "Orbit Ring",

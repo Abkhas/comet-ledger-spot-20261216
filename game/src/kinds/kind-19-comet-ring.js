@@ -1,5 +1,6 @@
 // Slip kind 20 of 72 (Rings): Comet Ring.
 // The true chart reads "ringed comet"; the Eclipse Clerk's copy reads "bare comet".
+// Comet Ring bares the comet: tail remains, ring removed.
 export default {
   id: 19,
   name: "Comet Ring",

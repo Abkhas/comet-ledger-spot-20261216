@@ -1,4 +1,6 @@
 // All 72 slip kinds, one module each under kinds/.
+// Six families of twelve: Stars, Rings, Ink, Instruments, Domes, Labels.
+// Order is the ledger order: kind id n sits at KINDS[n], plates draw from it.
 import k0 from './kinds/kind-00-pole-star.js';
 import k1 from './kinds/kind-01-twin-star.js';
 import k2 from './kinds/kind-02-falling-star.js';

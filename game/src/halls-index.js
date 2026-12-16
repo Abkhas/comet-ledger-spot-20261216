@@ -1,4 +1,5 @@
 // All 36 halls, one module each under halls/ (36 x 24 = 864 plates).
+// Hall order is plate order: hall h holds plates h*24 .. h*24+23 of the ledger.
 import h0 from './halls/hall-00-hall-of-the-first-comet.js';
 import h1 from './halls/hall-01-hall-of-brass-rings.js';
 import h2 from './halls/hall-02-hall-of-quiet-ink.js';

@@ -1,5 +1,6 @@
 // Slip kind 37 of 72 (Instruments): Brass Telescope.
 // The true chart reads "scope raised"; the Eclipse Clerk's copy reads "scope lowered".
+// Brass Telescope opens Instruments: the scope drops in the copy.
 export default {
   id: 36,
   name: "Brass Telescope",

@@ -1,5 +1,6 @@
 // Slip kind 47 of 72 (Instruments): Signal Bell.
 // The true chart reads "bell polished"; the Eclipse Clerk's copy reads "bell tarnished".
+// Signal Bell tarnishes: polish is the plate's alibi.
 export default {
   id: 46,
   name: "Signal Bell",

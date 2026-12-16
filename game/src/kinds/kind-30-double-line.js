@@ -1,5 +1,6 @@
 // Slip kind 31 of 72 (Ink): Double Line.
 // The true chart reads "double line"; the Eclipse Clerk's copy reads "single line".
+// Double Line halves the ruling: two strokes become one.
 export default {
   id: 30,
   name: "Double Line",
